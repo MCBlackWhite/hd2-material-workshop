@@ -8,11 +8,15 @@
 
 ## 安装
 
-以 Blender 4.3 为例。
+安装包已在 Windows 上的 Blender 4.0.2 和 4.3.2 验证。下面以 Blender 4.3 为例。
 
 1. 打开 **编辑（Edit）→ 偏好设置（Preferences）→ 插件（Add-ons）**。
 2. 点右上角下拉菜单，选择 **从磁盘安装（Install from Disk）**，直接选中下载的 ZIP。
 3. 启用 **天才の材质工坊**。在三维视图（3D Viewport）按 `N`，从侧栏打开工坊面板。
+
+## 本地工具
+
+首次处理需要 Unity 导入的源贴图时，请准备已安装且可运行的 Unity Editor。模型与差分由本机的 HD2SDK 导出。补齐成品时使用本地 SDK 和对应的游戏 data 目录。
 
 ## 问题反馈
 
