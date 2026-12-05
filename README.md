@@ -1,2 +1,21 @@
-# hd2-material-workshop
-天才の材质工坊 Blender 插件的下载与更新日志
+# 天才の材质工坊
+
+天才の材质工坊是一款面向《绝地潜兵2》Mod 制作的 Blender 插件，用于移植 Unity 中的 lilToon 材质。你可以在 Blender 里预览和调整材质，为头发、服装等部位制作独立配色，再编译导出 HD2 原生材质，配合 HD2SDK 补齐模型的材质资源。
+
+## 下载与更新
+
+在 [Releases](https://github.com/MCBlackWhite/hd2-material-workshop/releases) 查看已发布的版本和更新日志。展开对应版本的 **Assets（附件）**，下载天才の材质工坊的安装 ZIP。
+
+## 安装
+
+以 Blender 4.3 为例。
+
+1. 打开 **编辑（Edit）→ 偏好设置（Preferences）→ 插件（Add-ons）**。
+2. 点右上角下拉菜单，选择 **从磁盘安装（Install from Disk）**，直接选中下载的 ZIP。
+3. 启用 **天才の材质工坊**。在三维视图（3D Viewport）按 `N`，从侧栏打开工坊面板。
+
+## 问题反馈
+
+可以在 [Issues](https://github.com/MCBlackWhite/hd2-material-workshop/issues) 反馈问题。请附上工坊和 Blender 的版本，以及能说明问题的截图或报错信息。
+
+感谢煌坂参与插件的后续开发与改进，也感谢 AQ_Ex 提供 HD2SDK。
