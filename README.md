@@ -24,6 +24,6 @@
 
 ## 问题反馈
 
-可以在 [Issues](https://github.com/MCBlackWhite/hd2-material-workshop/issues) 反馈问题。请附上工坊和 Blender 的版本，以及能说明问题的截图或报错信息。
+使用中遇到问题，欢迎加入 **QQ 群 1136715950** 反馈。请附上工坊和 Blender 的版本，以及能说明问题的截图或报错信息。
 
 感谢煌坂参与插件的后续开发与改进，也感谢 AQ_Ex 提供 HD2SDK。
