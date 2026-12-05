@@ -18,6 +18,10 @@
 
 首次处理需要 Unity 导入的源贴图时，请准备已安装且可运行的 Unity Editor。模型与差分由本机的 HD2SDK 导出。补齐成品时使用本地 SDK 和对应的游戏 data 目录。
 
+## 发行包许可
+
+天才の材质工坊发行包中的原创插件代码采用 **AGPL v3（AGPL-3.0-only）**。安装包包含发行版对应源码、许可全文和第三方许可。
+
 ## 问题反馈
 
 可以在 [Issues](https://github.com/MCBlackWhite/hd2-material-workshop/issues) 反馈问题。请附上工坊和 Blender 的版本，以及能说明问题的截图或报错信息。
